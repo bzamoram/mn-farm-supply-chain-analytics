@@ -1,0 +1,11 @@
+# Root level ignores
+*.log
+
+# Large data files (optional - you're keeping CSVs)
+# data/raw/*.csv
+
+# OS and IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,26 @@
+supplier_id,supplier_name,supplier_type,city,region,contact_email,phone,reliability_score,avg_delivery_days,payment_terms_days,active_since
+1,Minnesota Ag Supply Co. 1,Manufacturer,Minneapolis,Southern,supplier1@mnag.com,(450) 428-3286,4.34,16,15,2017-05-20
+2,Minnesota Ag Supply Co. 2,Manufacturer,St. Cloud,Western,supplier2@mnag.com,(232) 230-2535,3.56,17,30,2017-11-04
+3,Minnesota Ag Supply Co. 3,Distributor,Maple Grove,Twin Cities Metro,supplier3@mnag.com,(227) 774-4257,3.67,15,60,2024-12-25
+4,Minnesota Ag Supply Co. 4,Distributor,Woodbury,Twin Cities Metro,supplier4@mnag.com,(484) 206-3615,4.84,19,60,2016-07-17
+5,Minnesota Ag Supply Co. 5,Wholesaler,Bloomington,Central,supplier5@mnag.com,(420) 981-6514,4.34,6,15,2019-10-24
+6,Minnesota Ag Supply Co. 6,Manufacturer,Plymouth,Northern,supplier6@mnag.com,(567) 552-5333,3.71,9,15,2022-08-28
+7,Minnesota Ag Supply Co. 7,Direct Farm Supplier,Maple Grove,Northern,supplier7@mnag.com,(587) 280-5803,4.31,6,45,2022-01-16
+8,Minnesota Ag Supply Co. 8,Distributor,Moorhead,Northern,supplier8@mnag.com,(246) 877-4733,3.62,4,45,2022-06-22
+9,Minnesota Ag Supply Co. 9,Manufacturer,Owatonna,Central,supplier9@mnag.com,(303) 589-5554,4.71,8,60,2017-03-06
+10,Minnesota Ag Supply Co. 10,Wholesaler,Rochester,Southern,supplier10@mnag.com,(563) 414-5374,4.71,14,15,2018-09-25
+11,Minnesota Ag Supply Co. 11,Distributor,Maple Grove,Central,supplier11@mnag.com,(367) 673-7216,4.84,13,45,2019-07-22
+12,Minnesota Ag Supply Co. 12,Distributor,Mankato,Southern,supplier12@mnag.com,(986) 994-1916,4.71,9,30,2021-02-15
+13,Minnesota Ag Supply Co. 13,Manufacturer,Winona,Southern,supplier13@mnag.com,(610) 474-2084,3.67,15,30,2019-11-04
+14,Minnesota Ag Supply Co. 14,Wholesaler,Duluth,Western,supplier14@mnag.com,(605) 858-8517,3.96,8,30,2019-01-19
+15,Minnesota Ag Supply Co. 15,Wholesaler,Rochester,Central,supplier15@mnag.com,(962) 774-9830,4.3,7,45,2024-01-10
+16,Minnesota Ag Supply Co. 16,Direct Farm Supplier,Faribault,Twin Cities Metro,supplier16@mnag.com,(608) 570-4593,3.68,14,30,2016-10-25
+17,Minnesota Ag Supply Co. 17,Direct Farm Supplier,St. Paul,Northern,supplier17@mnag.com,(312) 356-3621,4.91,11,60,2018-02-10
+18,Minnesota Ag Supply Co. 18,Manufacturer,Plymouth,Western,supplier18@mnag.com,(810) 679-9669,3.6,14,45,2024-10-21
+19,Minnesota Ag Supply Co. 19,Manufacturer,Mankato,Northern,supplier19@mnag.com,(898) 749-5371,4.54,5,45,2023-09-20
+20,Minnesota Ag Supply Co. 20,Manufacturer,Bloomington,Western,supplier20@mnag.com,(361) 664-1053,3.72,19,45,2016-11-29
+21,Minnesota Ag Supply Co. 21,Distributor,Maple Grove,Northern,supplier21@mnag.com,(840) 505-9317,4.41,4,30,2021-03-17
+22,Minnesota Ag Supply Co. 22,Distributor,Brooklyn Park,Central,supplier22@mnag.com,(752) 997-9689,3.58,7,15,2019-10-26
+23,Minnesota Ag Supply Co. 23,Wholesaler,Woodbury,Northern,supplier23@mnag.com,(314) 571-6038,4.86,4,30,2017-12-12
+24,Minnesota Ag Supply Co. 24,Manufacturer,Duluth,Twin Cities Metro,supplier24@mnag.com,(280) 287-8962,4.23,8,15,2018-12-10
+25,Minnesota Ag Supply Co. 25,Distributor,Rochester,Western,supplier25@mnag.com,(762) 369-5342,4.39,13,60,2023-11-30

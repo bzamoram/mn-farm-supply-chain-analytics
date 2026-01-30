@@ -1,0 +1,62 @@
+version: 2
+
+sources:
+  - name: raw
+    database: MN_AGRICULTURE_DB
+    schema: RAW
+    description: "Raw data loaded from S3 into Snowflake"
+    
+    tables:
+      - name: products
+        description: "Agricultural products catalog"
+        columns:
+          - name: product_id
+            description: "Unique product identifier"
+            tests:
+              - unique
+              - not_null
+              
+      - name: suppliers
+        description: "Supplier information"
+        columns:
+          - name: supplier_id
+            description: "Unique supplier identifier"
+            tests:
+              - unique
+              - not_null
+              
+      - name: farms
+        description: "Customer farms information"
+        columns:
+          - name: farm_id
+            description: "Unique farm identifier"
+            tests:
+              - unique
+              - not_null
+              
+      - name: orders
+        description: "Purchase orders"
+        columns:
+          - name: order_id
+            description: "Unique order identifier"
+            tests:
+              - unique
+              - not_null
+              
+      - name: order_items
+        description: "Order line items"
+        columns:
+          - name: item_id
+            description: "Unique item identifier"
+            tests:
+              - unique
+              - not_null
+              
+      - name: inventory
+        description: "Inventory stock levels"
+        columns:
+          - name: inventory_id
+            description: "Unique inventory record identifier"
+            tests:
+              - unique
+              - not_null

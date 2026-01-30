@@ -1,0 +1,151 @@
+farm_id,farm_name,farm_type,farm_size_category,total_acreage,county,region,organic_certified,customer_since,annual_revenue_tier,preferred_payment_method
+1,River Bend Ranch,Dairy Farm,Medium (500-1500 acres),622,Stearns,Central,No,2019-02-05,Tier 4 (>$1M),Credit
+2,Oak Hill Farm,Dairy Farm,Medium (500-1500 acres),1266,Dakota,Twin Cities Metro,Yes,2018-10-21,Tier 2 ($100K-$500K),Credit
+3,Prairie Farm,Crop Farm,Small (<500 acres),329,Beltrami,Northern,No,2018-07-17,Tier 1 (<$100K),Cash
+4,Maple Leaf Acres,Livestock Farm,Very Large (>3000 acres),2481,Itasca,Northern,No,2023-04-15,Tier 2 ($100K-$500K),Lease
+5,Prairie Homestead,Mixed Operation,Medium (500-1500 acres),1010,Anoka,Twin Cities Metro,No,2025-08-31,Tier 4 (>$1M),Lease
+6,Prairie Farm,Mixed Operation,Small (<500 acres),193,Traverse,Western,No,2019-09-01,Tier 3 ($500K-$1M),Credit
+7,Maple Leaf Homestead,Dairy Farm,Medium (500-1500 acres),700,Itasca,Northern,Yes,2021-02-21,Tier 4 (>$1M),Cash
+8,Prairie Homestead,Livestock Farm,Very Large (>3000 acres),1686,Beltrami,Northern,Yes,2024-11-16,Tier 1 (<$100K),Credit
+9,River Bend Homestead,Crop Farm,Medium (500-1500 acres),848,St. Louis,Northern,No,2022-11-30,Tier 2 ($100K-$500K),Lease
+10,Sunrise Homestead,Crop Farm,Medium (500-1500 acres),1159,Wright,Central,No,2025-09-12,Tier 4 (>$1M),Finance
+11,Valley Ranch,Mixed Operation,Very Large (>3000 acres),2454,Washington,Twin Cities Metro,Yes,2023-05-10,Tier 1 (<$100K),Credit
+12,Pioneer Homestead,Livestock Farm,Small (<500 acres),452,Ramsey,Twin Cities Metro,Yes,2021-10-01,Tier 1 (<$100K),Credit
+13,Prairie Acres,Dairy Farm,Small (<500 acres),196,Swift,Western,No,2025-12-21,Tier 1 (<$100K),Cash
+14,Pioneer Ranch,Crop Farm,Small (<500 acres),248,Blue Earth,Southern,No,2023-01-18,Tier 2 ($100K-$500K),Finance
+15,Heritage Ranch,Dairy Farm,Large (1500-3000 acres),1988,Wright,Central,No,2023-05-14,Tier 3 ($500K-$1M),Credit
+16,Pioneer Farm,Crop Farm,Very Large (>3000 acres),2050,Swift,Western,Yes,2024-07-13,Tier 2 ($100K-$500K),Finance
+17,Valley Ranch,Dairy Farm,Large (1500-3000 acres),2371,Dakota,Twin Cities Metro,No,2019-10-03,Tier 2 ($100K-$500K),Lease
+18,Maple Leaf Ranch,Livestock Farm,Small (<500 acres),316,Traverse,Western,Yes,2024-11-25,Tier 2 ($100K-$500K),Finance
+19,Heritage Ranch,Crop Farm,Small (<500 acres),483,Fillmore,Southern,No,2024-01-08,Tier 2 ($100K-$500K),Finance
+20,Golden Ranch,Dairy Farm,Large (1500-3000 acres),2938,Goodhue,Southern,Yes,2022-06-23,Tier 1 (<$100K),Lease
+21,Oak Hill Acres,Livestock Farm,Small (<500 acres),312,Hennepin,Twin Cities Metro,No,2022-11-23,Tier 2 ($100K-$500K),Lease
+22,Prairie Acres,Mixed Operation,Small (<500 acres),193,Anoka,Twin Cities Metro,Yes,2024-07-21,Tier 3 ($500K-$1M),Cash
+23,Meadow Ranch,Mixed Operation,Medium (500-1500 acres),1123,Ramsey,Twin Cities Metro,Yes,2020-10-13,Tier 3 ($500K-$1M),Cash
+24,Maple Leaf Homestead,Dairy Farm,Small (<500 acres),109,Sherburne,Central,Yes,2020-05-30,Tier 2 ($100K-$500K),Cash
+25,Heritage Ranch,Dairy Farm,Very Large (>3000 acres),1501,Hennepin,Twin Cities Metro,No,2021-08-20,Tier 2 ($100K-$500K),Finance
+26,Sunrise Homestead,Dairy Farm,Small (<500 acres),303,Wright,Central,Yes,2019-03-29,Tier 2 ($100K-$500K),Lease
+27,Valley Farm,Livestock Farm,Large (1500-3000 acres),2560,Beltrami,Northern,Yes,2021-03-29,Tier 4 (>$1M),Finance
+28,Oak Hill Homestead,Livestock Farm,Small (<500 acres),58,Koochiching,Northern,No,2022-08-10,Tier 1 (<$100K),Credit
+29,Meadow Farm,Livestock Farm,Medium (500-1500 acres),1315,Yellow Medicine,Western,Yes,2024-03-05,Tier 4 (>$1M),Finance
+30,Maple Leaf Farm,Livestock Farm,Very Large (>3000 acres),2654,Swift,Western,No,2019-02-08,Tier 2 ($100K-$500K),Finance
+31,Maple Leaf Acres,Crop Farm,Very Large (>3000 acres),1651,Hennepin,Twin Cities Metro,No,2023-10-03,Tier 4 (>$1M),Credit
+32,Prairie Ranch,Livestock Farm,Large (1500-3000 acres),2643,Traverse,Western,No,2022-08-24,Tier 4 (>$1M),Finance
+33,Heritage Acres,Mixed Operation,Large (1500-3000 acres),2127,Fillmore,Southern,No,2019-08-10,Tier 4 (>$1M),Cash
+34,Sunrise Ranch,Livestock Farm,Very Large (>3000 acres),2943,Fillmore,Southern,No,2021-12-16,Tier 2 ($100K-$500K),Lease
+35,Golden Acres,Livestock Farm,Very Large (>3000 acres),1603,Nicollet,Southern,No,2018-09-11,Tier 2 ($100K-$500K),Credit
+36,Valley Ranch,Livestock Farm,Large (1500-3000 acres),2750,Dakota,Twin Cities Metro,Yes,2025-01-01,Tier 2 ($100K-$500K),Cash
+37,Golden Farm,Crop Farm,Small (<500 acres),148,Beltrami,Northern,No,2024-01-10,Tier 4 (>$1M),Cash
+38,Valley Acres,Mixed Operation,Very Large (>3000 acres),2413,Wright,Central,Yes,2023-04-04,Tier 1 (<$100K),Lease
+39,Golden Farm,Dairy Farm,Medium (500-1500 acres),1377,Goodhue,Southern,Yes,2018-12-04,Tier 1 (<$100K),Lease
+40,Maple Leaf Ranch,Dairy Farm,Very Large (>3000 acres),2321,Traverse,Western,No,2020-08-14,Tier 4 (>$1M),Lease
+41,Meadow Acres,Dairy Farm,Very Large (>3000 acres),1660,Nicollet,Southern,No,2022-05-23,Tier 4 (>$1M),Cash
+42,Meadow Acres,Livestock Farm,Very Large (>3000 acres),2300,Dakota,Twin Cities Metro,No,2019-02-02,Tier 3 ($500K-$1M),Finance
+43,Valley Homestead,Crop Farm,Medium (500-1500 acres),776,Washington,Twin Cities Metro,Yes,2020-03-26,Tier 2 ($100K-$500K),Credit
+44,Maple Leaf Homestead,Mixed Operation,Very Large (>3000 acres),2915,Benton,Central,No,2021-03-04,Tier 1 (<$100K),Cash
+45,Sunrise Homestead,Mixed Operation,Very Large (>3000 acres),2718,Yellow Medicine,Western,No,2019-02-05,Tier 1 (<$100K),Finance
+46,Maple Leaf Acres,Livestock Farm,Very Large (>3000 acres),2139,Blue Earth,Southern,No,2025-06-28,Tier 2 ($100K-$500K),Finance
+47,River Bend Ranch,Mixed Operation,Very Large (>3000 acres),1959,Hennepin,Twin Cities Metro,No,2020-08-12,Tier 2 ($100K-$500K),Lease
+48,Pioneer Farm,Dairy Farm,Small (<500 acres),420,Wright,Central,Yes,2019-04-15,Tier 4 (>$1M),Cash
+49,Meadow Homestead,Mixed Operation,Medium (500-1500 acres),874,Ramsey,Twin Cities Metro,No,2020-11-11,Tier 2 ($100K-$500K),Lease
+50,Meadow Homestead,Livestock Farm,Large (1500-3000 acres),2249,Wright,Central,No,2022-08-21,Tier 1 (<$100K),Lease
+51,Valley Farm,Crop Farm,Small (<500 acres),87,Sherburne,Central,Yes,2024-03-27,Tier 1 (<$100K),Cash
+52,Heritage Acres,Dairy Farm,Small (<500 acres),414,Swift,Western,Yes,2019-07-17,Tier 4 (>$1M),Credit
+53,Oak Hill Acres,Dairy Farm,Very Large (>3000 acres),1937,Koochiching,Northern,Yes,2022-12-05,Tier 2 ($100K-$500K),Finance
+54,Pioneer Homestead,Crop Farm,Small (<500 acres),332,Stearns,Central,No,2023-09-06,Tier 2 ($100K-$500K),Credit
+55,Pioneer Farm,Dairy Farm,Small (<500 acres),275,Stearns,Central,Yes,2020-03-08,Tier 3 ($500K-$1M),Lease
+56,Oak Hill Farm,Livestock Farm,Small (<500 acres),146,Goodhue,Southern,No,2024-05-20,Tier 4 (>$1M),Credit
+57,Golden Acres,Mixed Operation,Large (1500-3000 acres),2378,Big Stone,Western,No,2020-08-17,Tier 2 ($100K-$500K),Finance
+58,Pioneer Ranch,Mixed Operation,Very Large (>3000 acres),1952,Blue Earth,Southern,No,2020-03-26,Tier 2 ($100K-$500K),Credit
+59,Golden Homestead,Livestock Farm,Very Large (>3000 acres),2158,Beltrami,Northern,No,2019-07-01,Tier 1 (<$100K),Lease
+60,Valley Ranch,Livestock Farm,Medium (500-1500 acres),691,Rice,Southern,No,2018-01-17,Tier 3 ($500K-$1M),Finance
+61,Valley Farm,Livestock Farm,Small (<500 acres),221,Goodhue,Southern,Yes,2021-05-28,Tier 4 (>$1M),Lease
+62,Golden Homestead,Dairy Farm,Very Large (>3000 acres),1657,Big Stone,Western,Yes,2024-11-29,Tier 1 (<$100K),Finance
+63,Meadow Ranch,Dairy Farm,Very Large (>3000 acres),2569,Beltrami,Northern,No,2025-01-09,Tier 3 ($500K-$1M),Lease
+64,Meadow Ranch,Livestock Farm,Large (1500-3000 acres),1598,Nicollet,Southern,No,2022-11-04,Tier 2 ($100K-$500K),Credit
+65,Maple Leaf Acres,Dairy Farm,Large (1500-3000 acres),2560,Anoka,Twin Cities Metro,Yes,2024-05-16,Tier 2 ($100K-$500K),Lease
+66,Valley Ranch,Livestock Farm,Large (1500-3000 acres),2872,Anoka,Twin Cities Metro,Yes,2024-12-19,Tier 3 ($500K-$1M),Cash
+67,Heritage Ranch,Livestock Farm,Small (<500 acres),351,Fillmore,Southern,Yes,2018-06-30,Tier 1 (<$100K),Finance
+68,Sunrise Ranch,Dairy Farm,Very Large (>3000 acres),2106,Anoka,Twin Cities Metro,No,2019-12-01,Tier 4 (>$1M),Lease
+69,Meadow Homestead,Livestock Farm,Medium (500-1500 acres),1492,Ramsey,Twin Cities Metro,Yes,2021-02-13,Tier 1 (<$100K),Lease
+70,Sunrise Acres,Mixed Operation,Small (<500 acres),240,Yellow Medicine,Western,Yes,2024-04-19,Tier 3 ($500K-$1M),Credit
+71,River Bend Acres,Dairy Farm,Small (<500 acres),465,Fillmore,Southern,No,2023-06-30,Tier 4 (>$1M),Lease
+72,Pioneer Farm,Livestock Farm,Very Large (>3000 acres),2684,Stearns,Central,Yes,2018-05-08,Tier 2 ($100K-$500K),Cash
+73,Valley Acres,Livestock Farm,Small (<500 acres),67,St. Louis,Northern,Yes,2022-12-22,Tier 2 ($100K-$500K),Credit
+74,Golden Ranch,Mixed Operation,Very Large (>3000 acres),2065,Swift,Western,Yes,2019-07-24,Tier 2 ($100K-$500K),Finance
+75,Valley Ranch,Livestock Farm,Very Large (>3000 acres),2846,Dakota,Twin Cities Metro,Yes,2023-03-11,Tier 4 (>$1M),Credit
+76,Heritage Farm,Dairy Farm,Medium (500-1500 acres),1185,Koochiching,Northern,Yes,2019-09-18,Tier 2 ($100K-$500K),Finance
+77,Golden Ranch,Livestock Farm,Very Large (>3000 acres),2811,Anoka,Twin Cities Metro,No,2025-12-11,Tier 3 ($500K-$1M),Lease
+78,Sunrise Homestead,Mixed Operation,Small (<500 acres),200,Swift,Western,No,2018-06-04,Tier 3 ($500K-$1M),Credit
+79,Pioneer Farm,Crop Farm,Medium (500-1500 acres),989,Traverse,Western,No,2021-11-10,Tier 1 (<$100K),Cash
+80,Heritage Homestead,Mixed Operation,Very Large (>3000 acres),2284,Koochiching,Northern,No,2018-09-03,Tier 1 (<$100K),Lease
+81,Oak Hill Farm,Livestock Farm,Very Large (>3000 acres),2699,Benton,Central,Yes,2022-02-09,Tier 3 ($500K-$1M),Lease
+82,River Bend Farm,Mixed Operation,Large (1500-3000 acres),2258,Traverse,Western,No,2019-06-22,Tier 1 (<$100K),Finance
+83,River Bend Farm,Livestock Farm,Large (1500-3000 acres),2420,Anoka,Twin Cities Metro,No,2024-09-21,Tier 4 (>$1M),Credit
+84,Golden Homestead,Dairy Farm,Large (1500-3000 acres),2024,Swift,Western,Yes,2025-11-15,Tier 2 ($100K-$500K),Finance
+85,Golden Farm,Dairy Farm,Large (1500-3000 acres),2402,Nicollet,Southern,Yes,2018-02-05,Tier 2 ($100K-$500K),Cash
+86,River Bend Farm,Livestock Farm,Small (<500 acres),222,Fillmore,Southern,Yes,2018-01-20,Tier 1 (<$100K),Lease
+87,Meadow Ranch,Crop Farm,Medium (500-1500 acres),820,Rice,Southern,No,2025-01-03,Tier 4 (>$1M),Lease
+88,Heritage Homestead,Dairy Farm,Very Large (>3000 acres),1899,Fillmore,Southern,Yes,2025-05-25,Tier 2 ($100K-$500K),Credit
+89,Maple Leaf Ranch,Livestock Farm,Very Large (>3000 acres),2471,Benton,Central,Yes,2023-03-22,Tier 3 ($500K-$1M),Finance
+90,Maple Leaf Homestead,Mixed Operation,Medium (500-1500 acres),970,Nicollet,Southern,No,2021-03-12,Tier 3 ($500K-$1M),Lease
+91,Valley Homestead,Mixed Operation,Large (1500-3000 acres),2615,Itasca,Northern,Yes,2020-04-13,Tier 4 (>$1M),Credit
+92,River Bend Acres,Livestock Farm,Very Large (>3000 acres),2226,Wright,Central,No,2023-06-06,Tier 1 (<$100K),Cash
+93,Prairie Homestead,Livestock Farm,Small (<500 acres),391,Nicollet,Southern,Yes,2018-02-20,Tier 2 ($100K-$500K),Lease
+94,Meadow Ranch,Dairy Farm,Small (<500 acres),202,Rice,Southern,No,2019-07-29,Tier 1 (<$100K),Finance
+95,Golden Farm,Mixed Operation,Large (1500-3000 acres),2713,Big Stone,Western,Yes,2021-02-22,Tier 2 ($100K-$500K),Finance
+96,Prairie Farm,Dairy Farm,Small (<500 acres),199,Blue Earth,Southern,No,2024-06-19,Tier 2 ($100K-$500K),Finance
+97,Sunrise Ranch,Crop Farm,Small (<500 acres),107,Benton,Central,No,2024-06-10,Tier 3 ($500K-$1M),Lease
+98,River Bend Acres,Dairy Farm,Medium (500-1500 acres),1191,Goodhue,Southern,Yes,2019-11-13,Tier 2 ($100K-$500K),Credit
+99,Pioneer Acres,Mixed Operation,Medium (500-1500 acres),1337,Rice,Southern,Yes,2020-12-13,Tier 4 (>$1M),Finance
+100,Sunrise Homestead,Mixed Operation,Large (1500-3000 acres),2502,Traverse,Western,No,2024-10-27,Tier 2 ($100K-$500K),Credit
+101,Meadow Homestead,Mixed Operation,Large (1500-3000 acres),2112,Yellow Medicine,Western,No,2024-04-30,Tier 4 (>$1M),Finance
+102,Prairie Acres,Dairy Farm,Very Large (>3000 acres),2576,Rice,Southern,No,2022-05-15,Tier 3 ($500K-$1M),Finance
+103,River Bend Ranch,Livestock Farm,Small (<500 acres),157,Traverse,Western,Yes,2018-01-05,Tier 1 (<$100K),Lease
+104,Oak Hill Acres,Livestock Farm,Medium (500-1500 acres),602,Swift,Western,Yes,2021-05-04,Tier 3 ($500K-$1M),Cash
+105,Golden Farm,Crop Farm,Small (<500 acres),311,Stearns,Central,No,2020-05-26,Tier 2 ($100K-$500K),Credit
+106,Heritage Acres,Livestock Farm,Large (1500-3000 acres),2491,Blue Earth,Southern,Yes,2018-02-16,Tier 3 ($500K-$1M),Finance
+107,Meadow Ranch,Dairy Farm,Large (1500-3000 acres),2366,Rice,Southern,Yes,2025-11-10,Tier 4 (>$1M),Credit
+108,River Bend Ranch,Dairy Farm,Medium (500-1500 acres),1435,Traverse,Western,Yes,2025-05-27,Tier 4 (>$1M),Credit
+109,Oak Hill Ranch,Livestock Farm,Small (<500 acres),318,Nicollet,Southern,No,2019-01-05,Tier 3 ($500K-$1M),Credit
+110,Pioneer Ranch,Dairy Farm,Very Large (>3000 acres),2135,Hennepin,Twin Cities Metro,Yes,2021-02-03,Tier 1 (<$100K),Lease
+111,Heritage Farm,Livestock Farm,Very Large (>3000 acres),2156,Anoka,Twin Cities Metro,Yes,2018-04-30,Tier 3 ($500K-$1M),Lease
+112,Maple Leaf Acres,Crop Farm,Small (<500 acres),368,Beltrami,Northern,No,2022-12-16,Tier 4 (>$1M),Finance
+113,Prairie Homestead,Mixed Operation,Medium (500-1500 acres),1103,Blue Earth,Southern,No,2020-12-17,Tier 3 ($500K-$1M),Credit
+114,Golden Acres,Livestock Farm,Medium (500-1500 acres),1450,Nicollet,Southern,No,2021-10-01,Tier 1 (<$100K),Finance
+115,Meadow Acres,Livestock Farm,Small (<500 acres),278,Wright,Central,Yes,2018-04-27,Tier 4 (>$1M),Credit
+116,Oak Hill Acres,Dairy Farm,Small (<500 acres),367,Ramsey,Twin Cities Metro,Yes,2025-10-09,Tier 2 ($100K-$500K),Credit
+117,Oak Hill Acres,Dairy Farm,Medium (500-1500 acres),626,Beltrami,Northern,Yes,2023-04-16,Tier 3 ($500K-$1M),Cash
+118,Prairie Farm,Dairy Farm,Large (1500-3000 acres),2512,St. Louis,Northern,Yes,2022-07-23,Tier 1 (<$100K),Finance
+119,Heritage Ranch,Dairy Farm,Large (1500-3000 acres),2581,Hennepin,Twin Cities Metro,Yes,2019-09-26,Tier 2 ($100K-$500K),Lease
+120,Golden Ranch,Crop Farm,Small (<500 acres),50,Rice,Southern,Yes,2025-10-20,Tier 4 (>$1M),Cash
+121,Sunrise Farm,Crop Farm,Large (1500-3000 acres),2619,Nicollet,Southern,No,2021-02-15,Tier 4 (>$1M),Lease
+122,Prairie Farm,Crop Farm,Very Large (>3000 acres),2059,Nicollet,Southern,No,2019-05-03,Tier 2 ($100K-$500K),Credit
+123,Pioneer Ranch,Dairy Farm,Large (1500-3000 acres),2760,Swift,Western,No,2020-06-15,Tier 3 ($500K-$1M),Lease
+124,Maple Leaf Acres,Mixed Operation,Small (<500 acres),321,Anoka,Twin Cities Metro,No,2021-04-27,Tier 4 (>$1M),Cash
+125,River Bend Homestead,Mixed Operation,Large (1500-3000 acres),2203,Nicollet,Southern,Yes,2022-01-10,Tier 3 ($500K-$1M),Lease
+126,Heritage Homestead,Livestock Farm,Large (1500-3000 acres),2080,Sherburne,Central,Yes,2025-10-08,Tier 1 (<$100K),Credit
+127,Oak Hill Acres,Crop Farm,Very Large (>3000 acres),2360,Anoka,Twin Cities Metro,Yes,2024-04-13,Tier 3 ($500K-$1M),Credit
+128,River Bend Farm,Mixed Operation,Large (1500-3000 acres),2599,Traverse,Western,No,2018-06-03,Tier 3 ($500K-$1M),Finance
+129,Golden Acres,Crop Farm,Medium (500-1500 acres),1155,Washington,Twin Cities Metro,Yes,2020-09-23,Tier 3 ($500K-$1M),Finance
+130,Valley Homestead,Crop Farm,Large (1500-3000 acres),2609,Yellow Medicine,Western,Yes,2025-07-07,Tier 3 ($500K-$1M),Credit
+131,Oak Hill Ranch,Dairy Farm,Large (1500-3000 acres),2808,Stearns,Central,Yes,2021-05-28,Tier 2 ($100K-$500K),Cash
+132,Sunrise Farm,Mixed Operation,Small (<500 acres),118,Washington,Twin Cities Metro,Yes,2020-10-05,Tier 4 (>$1M),Lease
+133,Oak Hill Ranch,Mixed Operation,Large (1500-3000 acres),1593,St. Louis,Northern,No,2022-11-09,Tier 1 (<$100K),Credit
+134,Sunrise Farm,Dairy Farm,Medium (500-1500 acres),1457,Swift,Western,No,2019-03-29,Tier 4 (>$1M),Lease
+135,Meadow Acres,Mixed Operation,Very Large (>3000 acres),2727,Blue Earth,Southern,Yes,2024-03-15,Tier 3 ($500K-$1M),Lease
+136,Pioneer Homestead,Crop Farm,Large (1500-3000 acres),1973,Traverse,Western,No,2024-10-15,Tier 1 (<$100K),Cash
+137,Valley Ranch,Mixed Operation,Small (<500 acres),390,Hennepin,Twin Cities Metro,Yes,2019-07-05,Tier 2 ($100K-$500K),Finance
+138,Sunrise Homestead,Livestock Farm,Large (1500-3000 acres),2812,Anoka,Twin Cities Metro,No,2022-10-24,Tier 2 ($100K-$500K),Cash
+139,Maple Leaf Ranch,Mixed Operation,Medium (500-1500 acres),856,Goodhue,Southern,Yes,2023-09-02,Tier 4 (>$1M),Credit
+140,Prairie Ranch,Mixed Operation,Small (<500 acres),299,Nicollet,Southern,No,2025-01-13,Tier 4 (>$1M),Lease
+141,Sunrise Ranch,Livestock Farm,Small (<500 acres),295,Wright,Central,Yes,2025-10-20,Tier 4 (>$1M),Finance
+142,Valley Homestead,Crop Farm,Very Large (>3000 acres),2703,Anoka,Twin Cities Metro,No,2025-09-10,Tier 1 (<$100K),Lease
+143,Oak Hill Acres,Livestock Farm,Large (1500-3000 acres),1941,Beltrami,Northern,Yes,2022-06-20,Tier 1 (<$100K),Cash
+144,Heritage Acres,Livestock Farm,Large (1500-3000 acres),2268,Big Stone,Western,Yes,2020-10-12,Tier 2 ($100K-$500K),Finance
+145,Heritage Farm,Dairy Farm,Medium (500-1500 acres),824,Swift,Western,Yes,2019-05-31,Tier 4 (>$1M),Lease
+146,Oak Hill Acres,Mixed Operation,Large (1500-3000 acres),2539,Big Stone,Western,No,2025-10-10,Tier 1 (<$100K),Lease
+147,Pioneer Farm,Mixed Operation,Large (1500-3000 acres),1835,Koochiching,Northern,No,2022-11-18,Tier 1 (<$100K),Finance
+148,Sunrise Ranch,Mixed Operation,Very Large (>3000 acres),1757,Ramsey,Twin Cities Metro,No,2019-05-12,Tier 1 (<$100K),Credit
+149,Maple Leaf Farm,Mixed Operation,Very Large (>3000 acres),2395,Yellow Medicine,Western,No,2024-01-17,Tier 2 ($100K-$500K),Finance
+150,Golden Farm,Mixed Operation,Medium (500-1500 acres),974,Ramsey,Twin Cities Metro,No,2020-05-01,Tier 1 (<$100K),Cash

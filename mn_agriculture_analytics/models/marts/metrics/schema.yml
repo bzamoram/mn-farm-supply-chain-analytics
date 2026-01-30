@@ -1,0 +1,48 @@
+version: 2
+
+models:
+  - name: monthly_sales_summary
+    description: "Monthly aggregated sales metrics by region with delivery performance KPIs"
+    columns:
+      - name: order_year
+        description: "Year of the order"
+      - name: order_month
+        description: "Month number (1-12)"
+      - name: order_month_start
+        description: "First day of the month (for time series analysis)"
+      - name: farm_region
+        description: "Minnesota region"
+      - name: total_orders
+        description: "Count of all orders in the period"
+      - name: net_revenue
+        description: "Total revenue after discounts"
+      - name: avg_order_value
+        description: "Average order value in the period"
+      - name: on_time_delivery_rate
+        description: "Percentage of orders delivered on time"
+      - name: season
+        description: "Agricultural season"
+
+  - name: supplier_performance
+    description: "Supplier performance scorecard with delivery metrics and revenue contribution"
+    columns:
+      - name: supplier_id
+        description: "Unique supplier identifier"
+        tests:
+          - unique
+          - not_null
+      - name: supplier_name
+        description: "Name of supplier"
+      - name: total_orders
+        description: "Total number of orders from this supplier"
+      - name: total_revenue
+        description: "Total revenue generated through this supplier"
+      - name: on_time_rate
+        description: "Percentage of orders delivered on time"
+      - name: overall_performance_score
+        description: "Composite performance score (0-100) based on reliability, delivery, and revenue"
+      - name: supplier_status
+        description: "Activity status (Active, Recently Active, Inactive, Dormant)"
+        tests:
+          - accepted_values:
+              values: ['Active', 'Recently Active', 'Inactive', 'Dormant']

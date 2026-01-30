@@ -1,0 +1,115 @@
+version: 2
+
+models:
+  - name: dim_products
+    description: "Product dimension table containing agricultural product catalog with categorization and pricing information"
+    columns:
+      - name: product_id
+        description: "Unique identifier for each product"
+        tests:
+          - unique
+          - not_null
+      - name: product_name
+        description: "Name of the agricultural product"
+        tests:
+          - not_null
+      - name: category
+        description: "Product category (e.g., Crop Seeds, Fertilizers, Equipment)"
+        tests:
+          - not_null
+          - accepted_values:
+              values: ['Crop Seeds', 'Fertilizers', 'Crop Protection', 'Equipment', 
+                       'Equipment Parts', 'Livestock Feed', 'Dairy Supplies', 'Precision Ag Tech']
+      - name: unit_price
+        description: "Base unit price for the product"
+        tests:
+          - not_null
+      - name: price_tier
+        description: "Categorization of product by price range (Low, Medium, High, Very High)"
+      - name: product_category_group
+        description: "Higher-level product grouping for analysis"
+
+  - name: dim_suppliers
+    description: "Supplier dimension table with performance metrics and contact information"
+    columns:
+      - name: supplier_id
+        description: "Unique identifier for each supplier"
+        tests:
+          - unique
+          - not_null
+      - name: supplier_name
+        description: "Name of the supplier"
+        tests:
+          - not_null
+      - name: reliability_score
+        description: "Supplier reliability rating (0-5 scale)"
+      - name: reliability_tier
+        description: "Categorized reliability (Excellent, Good, Fair, Poor)"
+      - name: years_active
+        description: "Number of years supplier has been active"
+
+  - name: dim_farms
+    description: "Farm/customer dimension table with location and farm characteristics"
+    columns:
+      - name: farm_id
+        description: "Unique identifier for each farm"
+        tests:
+          - unique
+          - not_null
+      - name: farm_name
+        description: "Name of the farm"
+        tests:
+          - not_null
+      - name: farm_type
+        description: "Type of farming operation (Crop Farm, Dairy Farm, Livestock Farm, Mixed Operation)"
+        tests:
+          - not_null
+          - accepted_values:
+              values: ['Crop Farm', 'Dairy Farm', 'Livestock Farm', 'Mixed Operation']
+      - name: region
+        description: "Minnesota region where farm is located"
+        tests:
+          - not_null
+      - name: total_acreage
+        description: "Total farm size in acres"
+      - name: is_organic
+        description: "Boolean flag indicating if farm is organic certified"
+
+  - name: fct_orders
+    description: "Fact table containing order transactions with aggregated metrics and dimensional context"
+    columns:
+      - name: order_id
+        description: "Unique identifier for each order"
+        tests:
+          - unique
+          - not_null
+      - name: farm_id
+        description: "Foreign key to dim_farms"
+        tests:
+          - not_null
+          - relationships:
+              to: ref('dim_farms')
+              field: farm_id
+      - name: supplier_id
+        description: "Foreign key to dim_suppliers"
+        tests:
+          - not_null
+          - relationships:
+              to: ref('dim_suppliers')
+              field: supplier_id
+      - name: order_date
+        description: "Date the order was placed"
+        tests:
+          - not_null
+      - name: order_status
+        description: "Current status of the order"
+        tests:
+          - not_null
+          - accepted_values:
+              values: ['Delivered', 'Cancelled', 'Returned', 'In Transit', 'Processing', 'Pending']
+      - name: net_order_total
+        description: "Total order value after discounts"
+      - name: on_time_delivery
+        description: "Boolean indicating if order was delivered on or before expected date"
+      - name: season
+        description: "Agricultural season when order was placed (Spring Planting, Fall Harvest, Winter, Summer)"

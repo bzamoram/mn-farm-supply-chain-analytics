@@ -1,0 +1,41 @@
+product_id,product_name,category,unit_price,unit_of_measure,supplier_lead_time_days,reorder_point,storage_temp_required
+1,Corn Seed,Crop Seeds,262.36,bag,35,24,Yes
+2,Soybean Seed,Crop Seeds,369.6,bag,27,92,Yes
+3,Wheat Seed,Crop Seeds,179.99,bag,17,97,Yes
+4,Oat Seed,Crop Seeds,250.11,bag,46,33,Yes
+5,Barley Seed,Crop Seeds,345.27,bag,59,11,Yes
+6,Sunflower Seed,Crop Seeds,366.6,bag,36,47,Yes
+7,Nitrogen Fertilizer,Fertilizers,400.39,ton,27,42,No
+8,Phosphate Fertilizer,Fertilizers,552.12,ton,28,98,No
+9,Potash Fertilizer,Fertilizers,545.61,ton,48,69,No
+10,Liquid Fertilizer,Fertilizers,583.18,gallon,53,71,No
+11,Organic Compost,Fertilizers,499.84,ton,58,73,No
+12,Herbicide,Crop Protection,2387.14,ton,43,60,Yes
+13,Insecticide,Crop Protection,3433.51,ton,15,48,Yes
+14,Fungicide,Crop Protection,165.0,ton,31,69,Yes
+15,Pesticide,Crop Protection,2860.11,ton,15,99,Yes
+16,Tractor,Equipment,56743.44,unit,26,69,No
+17,Combine Harvester,Equipment,64662.43,unit,14,56,No
+18,Planter,Equipment,81343.51,unit,23,45,No
+19,Sprayer,Equipment,84226.73,unit,10,11,No
+20,Tillage Equipment,Equipment,163175.66,unit,48,13,No
+21,Grain Cart,Equipment,85077.7,unit,24,99,No
+22,Tractor Parts,Equipment Parts,1151.9,ton,16,71,No
+23,Harvester Parts,Equipment Parts,2320.31,ton,37,57,No
+24,Planter Parts,Equipment Parts,850.02,ton,20,96,No
+25,Hydraulic Parts,Equipment Parts,1326.04,ton,46,94,No
+26,Belts & Filters,Equipment Parts,1002.26,ton,24,62,No
+27,Corn Feed,Livestock Feed,2975.08,bag,31,69,No
+28,Soybean Meal,Livestock Feed,2759.21,bag,47,38,No
+29,Hay & Forage,Livestock Feed,4030.77,bag,7,98,No
+30,Protein Supplement,Livestock Feed,4935.75,bag,30,10,No
+31,Mineral Mix,Livestock Feed,1073.71,bag,30,72,No
+32,Milking Equipment,Dairy Supplies,4095.76,ton,23,17,No
+33,Feed Additives,Dairy Supplies,3672.14,ton,39,14,No
+34,Cattle Health Products,Dairy Supplies,4638.87,ton,47,37,No
+35,Bedding Material,Dairy Supplies,4329.21,ton,14,21,No
+36,GPS System,Precision Ag Tech,6301.67,unit,54,32,No
+37,Soil Sensors,Precision Ag Tech,10694.94,unit,43,53,No
+38,Yield Monitor,Precision Ag Tech,10288.25,unit,33,44,No
+39,Weather Station,Precision Ag Tech,8138.79,unit,43,56,No
+40,Farm Management Software,Precision Ag Tech,11272.18,unit,7,14,No

@@ -1,0 +1,41 @@
+# dbt - Core files to ignore 
+target/
+dbt_packages/
+logs/
+dbt_modules/ 
+
+# dbt - Credentrials and sensitive files
+profiles.yml
+.user.yml
+*.log
+.env
+
+# CRITICAL - Don't commit virtual environments
+dbt-env/
+venv/
+
+# Python - Virtual environments
+*.pyc
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Python - Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg

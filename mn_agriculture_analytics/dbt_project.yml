@@ -1,0 +1,28 @@
+name: 'mn_agriculture_analytics'
+version: '1.0.0'
+config-version: 2
+
+profile: 'mn_agriculture_analytics'
+
+model-paths: ["models"]
+analysis-paths: ["analyses"]
+test-paths: ["tests"]
+seed-paths: ["seeds"]
+macro-paths: ["macros"]
+snapshot-paths: ["snapshots"]
+
+clean-targets:
+  - "target"
+  - "dbt_packages"
+
+models: 
+  mn_agriculture_analytics:
+    # Config for staging models (silver layer)
+    staging:
+      +materialized: view
+      +schema: staging
+
+    # Config for marts/analytics models (gold layer)
+    marts: 
+      +materialized: table
+      +schema: analytics
